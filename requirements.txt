@@ -1,0 +1,3 @@
+mutagen
+openai
+python-dotenv
